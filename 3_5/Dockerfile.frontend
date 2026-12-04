@@ -26,4 +26,4 @@ USER appuser
 
 EXPOSE 5001
 
-CMD ["serve", "-s", "-l", "5001", "build"
+CMD ["serve", "-s", "-l", "5001", "build"]
